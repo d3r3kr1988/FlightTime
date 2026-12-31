@@ -3,7 +3,7 @@
 ## Title: FlightTime
 ## Notes: Learns flight durations and shares route data with other players.
 ## Author: FlightTime Community
-## Version: 1.1.0
+## Version: 1.3.0
 ## SavedVariables: FlightTimeDB
 
 FlightTime.lua
