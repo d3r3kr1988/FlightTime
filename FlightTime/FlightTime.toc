@@ -1,0 +1,9 @@
+
+## Interface: 16001
+## Title: FlightTime
+## Notes: Learns flight durations and shares route data with other players.
+## Author: FlightTime Community
+## Version: 1.1.0
+## SavedVariables: FlightTimeDB
+
+FlightTime.lua
